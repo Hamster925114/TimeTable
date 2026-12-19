@@ -109,7 +109,7 @@ while running:
                     week_plus -= 1
                     if week_number <= 1:
                         week_plus += 1
-                elif rect_this_week.collidepoint(event.pos):
+                elif rect_this_week.collidepoint(event.pos) and not week_plus == 0:
                     week_plus = 0
 
                 elif event.pos[1] < 20:
