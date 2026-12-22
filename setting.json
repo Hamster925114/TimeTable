@@ -12,6 +12,8 @@
   "Term":"2026-2027学期",
   "Transparency":200,
   "TermStartDate":[2026,9,14],
+  "ShowEndDate":1,
   "TermEndDate":[2027,1,15],
+  "ShowExamDate":1,
   "ExamDate":[2027,1,4]
 }

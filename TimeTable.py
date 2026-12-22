@@ -137,8 +137,10 @@ while running:
     test_day_left = font_simyout.render(f'本学期剩余{day_left}天',True,test_color)
     test_exam_day_left = font_simyout.render(f'距期末{day_exam_left}天', True, test_color)
     screen.blit(test_week_number,(240,2))
-    screen.blit(test_day_left,(390,2))
-    screen.blit(test_exam_day_left, (520, 2))
+    if setting['ShowEndDate']:
+        screen.blit(test_day_left,(350,2))
+    if setting['ShowExamDate']:
+        screen.blit(test_exam_day_left, (500, 2))
 
     pygame.draw.rect(screen,test_color,rect_week_plus,1)
     pygame.draw.rect(screen,test_color,rect_week_minus,1)
@@ -181,7 +183,7 @@ while running:
 
     test_month = font_simyout.render(f'{month}月',True,test_color)
     screen.blit(test_month,(table_width-53,20+table_height/3.5))
-    screen.blit(test_term,(70,2))
+    screen.blit(test_term,(80,2))
 
     #显示日期
     for d in range(weekday,weekday+8):
