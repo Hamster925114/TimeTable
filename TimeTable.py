@@ -63,7 +63,7 @@ class_time = setting['ClassTime']
 
 rect_week_minus = pygame.Rect(220,2.5,15,15)
 rect_week_plus = pygame.Rect(295,2.5,15,15)
-rect_this_week = pygame.Rect(330,2.5,35,17)
+rect_this_week = pygame.Rect(320,2.5,35,17)
 text_plus = font_simyout.render(">",True,test_color)
 text_minus = font_simyout.render("<",True,test_color)
 text_this_week = font_simyout.render("本周",True ,test_color)
@@ -138,7 +138,7 @@ while running:
     test_exam_day_left = font_simyout.render(f'距期末{day_exam_left}天', True, test_color)
     screen.blit(test_week_number,(240,2))
     if setting['ShowEndDate']:
-        screen.blit(test_day_left,(350,2))
+        screen.blit(test_day_left,(360,2))
     if setting['ShowExamDate']:
         screen.blit(test_exam_day_left, (500, 2))
 
@@ -148,7 +148,7 @@ while running:
     screen.blit(text_minus, (222, 2.5))
 
     if not week_plus == 0:
-        screen.blit(text_this_week,(330,2))
+        screen.blit(text_this_week,(320,2))
         pygame.draw.rect(screen,test_color,rect_this_week,1)
 
     if week_plus == 0:
